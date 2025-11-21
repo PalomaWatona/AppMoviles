@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "576192458722",
+    "project_id": "evaluacion2-d8178",
+    "storage_bucket": "evaluacion2-d8178.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:576192458722:android:7b457ad03ee13412c1d3bb",
+        "android_client_info": {
+          "package_name": "cl.inacap.evaluacion2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCe850zyvMS8qdl84qvg69Nsv2BuzNf1Zc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
